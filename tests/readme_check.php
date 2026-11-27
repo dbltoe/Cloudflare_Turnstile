@@ -31,7 +31,7 @@ check('it has at least 12 sections', preg_match_all('~^## ~m', $readme) >= 12);
 check('it ends with Changelog, then License', preg_match('~\n## Changelog\n\nSee `CHANGELOG\.md`\.[^\n]+\n\n## License\n\n~', $readme) === 1);
 check('it names the license: GPL version 2, with the GNU URL',
     strpos($readme, 'Cloudflare Turnstile is free software under the GNU General Public License, version 2 (https://www.gnu.org/licenses/old-licenses/gpl-2.0.html); the full text is in `LICENSE`.') !== false);
-check('it carries the copyright sentence', strpos($readme, "Copyright \u{00A9} 2026 My Zen Cart Host (dbltoe).") !== false);
+check('it carries the copyright sentence', strpos($readme, "Copyright \u{00A9} 2026 myZenCartZone.com (dbltoe).") !== false);
 check('LICENSE is the GNU GPL version 2 text', strpos((string)file_get_contents($ROOT . '/LICENSE'), 'Version 2, June 1991') !== false);
 check('it says how to open it once installed', strpos($readme, "Once it's installed, a superuser can open this guide from the **ReadMe** button in Plugin Manager.") !== false);
 check('LF line endings, no tabs', strpos($readme, "\r") === false && strpos($readme, "\t") === false);
