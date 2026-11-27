@@ -83,7 +83,7 @@ check('the guide renders with its headings', substr_count($html, '<h2>') === pre
 check('the settings render as a table', strpos($html, '<th>Setting</th>') !== false && strpos($html, '<td>Enable Cloudflare Turnstile?</td>') !== false);
 check('all four tables render, every row with two cells', substr_count($html, '<table>') === 4
     && preg_match_all('~<tr>~', $html) === preg_match_all('~<tr><t([hd])>.*?</t\1><t\1>.*?</t\1></tr>~', $html));
-check('the numbered steps render as lists', substr_count($html, '<ol>') === 5 && substr_count($html, '<ul>') === 1);
+check('the numbered steps render as lists', substr_count($html, '<ol>') === 5 && substr_count($html, '<ul>') === 2);
 check('the offer and the Secret key note render as quotes', substr_count($html, '<blockquote>') === 2
     && strpos($html, '<blockquote><strong>Rather not do the Cloudflare part yourself?</strong>') !== false
     && strpos($html, '<blockquote><strong>Keep the Secret key secret.</strong>') !== false);
