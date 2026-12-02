@@ -23,7 +23,7 @@ check('no readme.html anywhere (it was served publicly from zc_plugins/)',
 check('the package-root README.md is byte-identical to the plugin\'s',
     is_file($ROOT . '/README.md') && md5_file($ROOT . '/README.md') === md5_file($PLUGIN . '/README.md'));
 check('the top block has the agreed shape', strpos($readme, "# Cloudflare Turnstile\n\nVersion " . ltrim($version, 'v')
-    . " \u{00B7} Zen Cart 1.5.8 through 3.0.0 \u{00B7} PHP 7.4 through 8.5 \u{00B7} GPL v2 \u{00B7} by My Zen Cart Host (dbltoe)\n\n") === 0);
+    . " \u{00B7} Zen Cart 1.5.8 through 3.0.0 \u{00B7} PHP 7.4 through 8.5 \u{00B7} GPL v2 \u{00B7} by myZenCartZone.com (dbltoe)\n\n") === 0);
 check('every path it quotes uses this version directory',
     preg_match_all('~zc_plugins/Turnstile/(v[0-9.]+)~', $readme, $m) > 0
     && count(array_unique($m[1])) === 1 && $m[1][0] === $version);

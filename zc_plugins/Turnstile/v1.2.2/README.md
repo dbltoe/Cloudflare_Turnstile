@@ -1,6 +1,6 @@
 # Cloudflare Turnstile
 
-Version 1.2.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by My Zen Cart Host (dbltoe)
+Version 1.2.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Stop bot signups and Contact Us spam with Cloudflare's free check. No picture puzzles, and nothing goes to Google.
 
@@ -124,7 +124,7 @@ Turnstile Pro is a separate add-on for stores that want more: protection for che
 
 ## Support
 
-Cloudflare Turnstile for Zen Cart is written and maintained by My Zen Cart Host (dbltoe). Questions and reports are welcome in the Zen Cart forum support thread (https://www.zen-cart.com/threads/207429?page=1#post-1347614), which is also linked from the plugin's Plugin Manager panel, or as an issue on the GitHub repository (https://github.com/dbltoe/Cloudflare_Turnstile).
+Cloudflare Turnstile for Zen Cart is written and maintained by myZenCartZone.com (dbltoe). Questions and reports are welcome in the Zen Cart forum support thread (https://www.zen-cart.com/threads/207429?page=1#post-1347614), which is also linked from the plugin's Plugin Manager panel, or as an issue on the GitHub repository (https://github.com/dbltoe/Cloudflare_Turnstile).
 
 The download also carries `docs/INSTALL.md`, `docs/CONFIGURATION.md`, `docs/COMPATIBILITY.md` and `docs/CUSTOMIZING.md`, for notifiers, wording, styling and version details.
 

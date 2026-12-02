@@ -25,7 +25,7 @@ The check goes on every form that creates an account (the Create Account page, t
 
 Setting it up takes about five minutes in a free Cloudflare account, and your store doesn't need to run through Cloudflare. Paste the Site Key and Secret Key into Configuration > Cloudflare Turnstile and the check is live. Until both keys are in, the plugin does nothing, so it's safe to install first. The check appears just above each form's button with no template file changed, and the package includes a step-by-step guide to every Cloudflare screen.
 
-**Zen Cart v1.5.8 through v3.0.0, PHP 7.4 through 8.5**, one codebase. Encapsulated: one folder under `zc_plugins`, installed from Plugin Manager, with no core or template file edited. Works with One Page Checkout. By My Zen Cart Host (dbltoe). GPL v2. Cloudflare and Turnstile are trademarks of Cloudflare, Inc.; this plugin isn't made or endorsed by Cloudflare.
+**Zen Cart v1.5.8 through v3.0.0, PHP 7.4 through 8.5**, one codebase. Encapsulated: one folder under `zc_plugins`, installed from Plugin Manager, with no core or template file edited. Works with One Page Checkout. By myZenCartZone.com (dbltoe). GPL v2. Cloudflare and Turnstile are trademarks of Cloudflare, Inc.; this plugin isn't made or endorsed by Cloudflare.
 
 **Want more?** Cloudflare Turnstile Pro (61) adds the check to Login, Password Forgotten and Gift Certificate send, a strict mode for a store under attack, and a report of every check.
 
