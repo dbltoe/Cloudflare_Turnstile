@@ -1,6 +1,6 @@
 # Cloudflare Turnstile
 
-Version 1.2.2 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
+Version 1.2.3 · Zen Cart 1.5.8 through 3.0.0 · PHP 7.4 through 8.5 · GPL v2 · by myZenCartZone.com (dbltoe)
 
 Stop bot signups and Contact Us spam with Cloudflare's free check. No picture puzzles, and nothing goes to Google.
 
@@ -32,7 +32,7 @@ Each form can be switched on or off on its own. The check is placed just above t
 
 ## Installing
 
-1. Upload the `zc_plugins/Turnstile` folder from the package into your store's `zc_plugins` folder, so that it lands at `<store root>/zc_plugins/Turnstile/v1.2.2/`. Nothing goes anywhere else.
+1. Upload the `zc_plugins/Turnstile` folder from the package into your store's `zc_plugins` folder, so that it lands at `<store root>/zc_plugins/Turnstile/v1.2.3/`. Nothing goes anywhere else.
 2. In the admin, go to **Modules > Plugin Manager**, select **Cloudflare Turnstile** and click **Install**.
 3. A new settings page appears at **Configuration > Cloudflare Turnstile**, and the plugin's Plugin Manager panel gets a **Settings** button that opens it. The plugin does nothing until you enter the two keys from Cloudflare, so it's safe to install before you have them.
 
@@ -112,7 +112,7 @@ Want to test without touching your live store? On a test copy, use Cloudflare's 
 
 ## Upgrading and uninstalling
 
-**Upgrade:** upload the new version folder beside the old one, so both the old folder and `zc_plugins/Turnstile/v1.2.2/` are present, and click **Upgrade** in Plugin Manager. Your keys and choices are kept; new settings arrive with sensible defaults. Delete the old version folder afterward.
+**Upgrade:** upload the new version folder beside the old one, so both the old folder and `zc_plugins/Turnstile/v1.2.3/` are present, and click **Upgrade** in Plugin Manager. Your keys and choices are kept; new settings arrive with sensible defaults. Delete the old version folder afterward.
 
 **Version 1.2.2** replaces readme.html with this guide: the ReadMe button in Plugin Manager now opens it inside the admin, for superusers, in its own window. Nothing changes on the storefront or in the settings.
 

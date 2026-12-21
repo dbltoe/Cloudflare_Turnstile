@@ -1,6 +1,14 @@
 Cloudflare Turnstile changelog
 ==============================
 
+v1.2.3 (2026-12-20)
+-------------------
+- Tested on Zen Cart 2.0.2, 2.1.1 and 2.2.3, which are now in the manifest's list of supported versions.
+- No other changes.
+
+Upgrading: put the v1.2.3 folder beside the old one and click Upgrade in
+Admin > Modules > Plugin Manager. Your keys and settings are kept.
+
 v1.2.2 (2026-12-02)
 -------------------
 - readme.html is replaced by README.md. The ReadMe button in Plugin Manager
